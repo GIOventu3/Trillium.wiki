@@ -25,6 +25,11 @@
 
 * Notice - Repacks are compressed version of games to download in smaller size to reduce install time. Good for slow bandwidth or data limits.
 ***
-***
 * [FitGirl Repacks](https://fitgirl-repacks.site/) - Download / Torrent / Best Repack Site
 * [M4ckdoge](https://m4ckd0ge-repacks.site/) - Download / [Discord](https://discord.gg/693hNBdymb) / Alternative to FitGirl
+***
+# Indie Games 
+
+* [itich.io](https://itch.io/games/new-and-popular/featured/free) - Best Indie Game Site / [Discord](https://discord.gg/qDaYeXPsRK)
+***
+# Others Coming Soon :)
