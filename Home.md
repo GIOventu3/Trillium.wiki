@@ -1,3 +1,5 @@
 # **Welcome to the Trillium wiki!**
 
-M**ake sure to do everything on readme**
+M**ake sure to do everything in Readme**
+
+* [Androids](https://github.com/GIO-StillLearning/Trillium/wiki/Android)
