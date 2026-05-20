@@ -20,3 +20,11 @@
 * [GameBounty](https://gamebounty.world/) - Direct Download / [Discord](https://discord.gg/dmjUJ4xCEV)
 
 * [SteamUnderground](https://steamunderground.net/) - Direct Download / [Discord](https://discord.gg/hxdv7eJ5Yt)
+
+# Game Repacks
+
+* Notice - Repacks are compressed version of games to download in smaller size to reduce install time. Good for slow bandwidth or data limits.
+***
+***
+* [FitGirl Repacks](https://fitgirl-repacks.site/) - Download / Torrent / Best Repack Site
+* [M4ckdoge](https://m4ckd0ge-repacks.site/) - Download / [Discord](https://discord.gg/693hNBdymb) / Alternative to FitGirl
