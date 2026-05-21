@@ -6,8 +6,7 @@
 * ⭐ System Info Tools - [CPU-Z](https://www.cpuid.com/softwares/cpu-z.html), [GPU-Z](https://www.techpowerup.com/download/techpowerup-gpu-z/), [Crystal Disk Info](https://crystalmark.info/en/software/crystaldiskinfo/)
 # System Tweaks
 
-* ⭐  [CTT Tweaks](https://christitus.com/windows-tool/) - The Best, The Goat, The Ultimate Windows Utility
-* ⭐  [Massgrave](https://massgrave.dev/) - Windows / Office / Activation Scripts 
+* ⭐  [CTT Tweaks](https://christitus.com/windows-tool/) - The Best, The Goat, The Ultimate Windows Utility 
 * ⭐  [Windhawk](https://windhawk.net/) - Ui, System Tweaking Tool
 * ⭐ [Winaero](https://winaero.com/) - Really good tweaking tool / can change your windows start up sound
 
@@ -29,4 +28,12 @@
 * ⭐ [Mic Test](https://onlinemictest.com/)
 
 # Windows ISOs
-* ⭐ 
+* ⭐ [Real Installions](https://massgrave.dev/genuine-installation-media) - Windows ISOs / [Clean Installation Guide](https://massgrave.dev/clean_install_windows)
+* ⭐ [Old Schools](https://www.oldschoolos.com/) - Old Windows ISOs
+# Windows Activation
+* ⭐  [Massgrave](https://massgrave.dev/) - Windows / Office / Activation Scripts
+# Windows Customization
+* ⭐ [Rainmeter](https://www.rainmeter.net/), ⭐ [Seelen UI](https://github.com/eythaann/Seelen-UI) - Desktop Customization Enviroments
+* ⭐ [VS Themes](https://vsthemes.org/en/) - Theme Index
+* ⭐ [OpenRGB](https://openrgb.org/) - RGB Control
+* ⭐ [TranslucentTB](https://github.com/TranslucentTB/TranslucentTB), [Taskbar Tweaker](https://tweaker.ramensoftware.com/) - Taskbar Customization
