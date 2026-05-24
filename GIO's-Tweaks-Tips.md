@@ -7,5 +7,5 @@
 * Network Optimization #2 : Open the network you're using > properties > configure <br> Advanced EEE > Disable <br> Auto Disable Gigabit > Disable <br> Energy-Efficient Ethernet > Disable <br> Green Ethernet > Disable
 
 # Archived Tweak Tips
-* [Network Optimizations](https://mega.nz/file/IFNSiCzJ#4blvKB9DnQhrNNPRGmS7NC7wtAfVcagYB5_0xP5AH0U) - Made by Khorive Tech / Archived before he private all his vids
+* [Network Optimizations](https://mega.nz/file/IFNSiCzJ#4blvKB9DnQhrNNPRGmS7NC7wtAfVcagYB5_0xP5AH0U) - Made by [Khorvie Tech](https://www.youtube.com/@khorvietech) / Archived before he private all his vids
 * [Process Lasso](https://mega.nz/file/oMVUmKQS#XZPtDkQk86_1NJ0_qmv3O17UZC4HyTa1yEpArfwVCXw) - Editor's Choice / Increase performance of your processor, gpu, memory / [How To Use](https://youtu.be/xXpnCqXxwz8?si=8mVCbTCp5qydFp0Z)
