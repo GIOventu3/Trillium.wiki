@@ -8,3 +8,4 @@
 
 # Archived Tweak Tips
 * [Network Optimizations](https://wormhole.app/OLZ668#rwQTjaDsQ-LSZC4ii3YhYQ) - Made by Khorive Tech / Archived before he private all his vids
+* [Process Lasso](https://mega.nz/file/oMVUmKQS#XZPtDkQk86_1NJ0_qmv3O17UZC4HyTa1yEpArfwVCXw) - Editor's Choice / Increase performance of your processor, gpu, memory / [How To Use](https://youtu.be/xXpnCqXxwz8?si=8mVCbTCp5qydFp0Z)
