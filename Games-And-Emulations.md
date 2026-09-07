@@ -32,4 +32,6 @@
 
 * [itich.io](https://itch.io/games/new-and-popular/featured/free) - Best Indie Game Site / [Discord](https://discord.gg/qDaYeXPsRK)
 ***
-# Others Coming Soon :)
+# How To Pirate On Linux
+ Start by downloading a game launcher, which is the easiest method. Game launcher you can use , [Lutris](https://lutris.net/) (Recommended), [Heroic Game Launcher](https://heroicgameslauncher.com/), [Faugus](https://github.com/Faugus/faugus-launcher) and [Bottles](https://usebottles.com/).
+Open the **launcher** you've downloaded, For **lutris**, click plus > locally installed games > click runner and set it to wine > in game options, for executable located the .exe (Your game, they usually come with their name, e.g. gmod.exe) > you can leave the arguments blank > for working directory, located the game folder and select it > for wine prefixes, it is recommended to make a separate folder beside your game folder > name it wine prefix > head to ruunner options > wine version to GE-Proton or Proton Experimental (if the game doesn't work, you can also download more protons in the official sites) > For Game info > fill in anything you want > open the game > you're good to go.
