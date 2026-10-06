@@ -1,3 +1,5 @@
+# **Made For Windows**
+***
 # Optimization Tips
 * Run command prompt as admin and paste this `powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61`,<br> if succeed it should say print a message saying: `Power Scheme GUID: ... (Ultimate Performance)` > now open choose a power plan > use the `Ultimate Performance`
 
