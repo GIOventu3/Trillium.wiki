@@ -1,0 +1,1 @@
+[DaVinci Resolve Universal license Patcher](url)
