@@ -1,1 +1,1 @@
-[DaVinci Resolve Universal license Patcher](url)
+[DaVinci Resolve Universal license Patcher](https://onefiles.net/a1b77819ad8f37b8)
